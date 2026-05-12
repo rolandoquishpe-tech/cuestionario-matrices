@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Cuestionario Interactivo - Matrices</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f6f9;
+    margin:20px;
+    padding:20px;
+}
+
+.container{
+    max-width:900px;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+    margin:auto;
+}
+
+h1{
+    text-align:center;
+    color:#1e3a5f;
+}
+
+.question{
+    margin-bottom:25px;
+    padding:15px;
+    border-left:5px solid #1e88e5;
+    background:#f9fbff;
+}
+
+button{
+    background:#1e88e5;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    font-size:16px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1565c0;
+}
+
+.correct{
+    color:green;
+    font-weight:bold;
+}
+
+.incorrect{
+    color:red;
+    font-weight:bold;
+}
+
+.resultado{
+    font-size:20px;
+    margin-top:20px;
+    text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Cuestionario Interactivo: Matrices</h1>
+
+<form id="quizForm">
+
+<!-- VERDADERO/FALSO -->
+
+<div class="question">
+<p><b>1.</b> Una matriz cuadrada tiene igual número de filas y columnas.</p>
+<input type="radio" name="q1" value="V"> Verdadero<br>
+<input type="radio" name="q1" value="F"> Falso
+</div>
+
+<div class="question">
+<p><b>2.</b> El producto de un vector fila por un vector columna siempre da como resultado una matriz.</p>
+<input type="radio" name="q2" value="V"> Verdadero<br>
+<input type="radio" name="q2" value="F"> Falso
+</div>
+
+<div class="question">
+<p><b>3.</b> Para sumar matrices deben tener el mismo orden.</p>
+<input type="radio" name="q3" value="V"> Verdadero<br>
+<input type="radio" name="q3" value="F"> Falso
+</div>
+
+<!-- OPCION MULTIPLE -->
+
+<div class="question">
+<p><b>4.</b> ¿Qué representa el elemento a₂₃?</p>
+
+<input type="radio" name="q4" value="a"> Fila 3 columna 2<br>
+<input type="radio" name="q4" value="b"> Fila 2 columna 3<br>
+<input type="radio" name="q4" value="c"> Diagonal principal<br>
+<input type="radio" name="q4" value="d"> Orden de la matriz
+</div>
+
+<div class="question">
+<p><b>5.</b> ¿Cuál es la traza de la matriz [[2,1],[3,4]]?</p>
+
+<input type="radio" name="q5" value="a"> 5<br>
+<input type="radio" name="q5" value="b"> 6<br>
+<input type="radio" name="q5" value="c"> 7<br>
+<input type="radio" name="q5" value="d"> 8
+</div>
+
+<div class="question">
+<p><b>6.</b> ¿Cuál es el resultado de multiplicar cada elemento de una matriz por un número?</p>
+
+<input type="radio" name="q6" value="a"> Suma matricial<br>
+<input type="radio" name="q6" value="b"> Producto escalar<br>
+<input type="radio" name="q6" value="c"> Producto punto<br>
+<input type="radio" name="q6" value="d"> Transpuesta
+</div>
+
+<div class="question">
+<p><b>7.</b> Para que el producto AB exista:</p>
+
+<input type="radio" name="q7" value="a"> Filas de A = filas de B<br>
+<input type="radio" name="q7" value="b"> Columnas de A = columnas de B<br>
+<input type="radio" name="q7" value="c"> Columnas de A = filas de B<br>
+<input type="radio" name="q7" value="d"> Filas de A = columnas de A
+</div>
+
+<!-- EMPAREJAMIENTO -->
+
+<div class="question">
+<p><b>8.</b> Empareja el concepto con su definición:</p>
+
+A. Matriz cuadrada <br>
+B. Traza <br>
+C. Vector columna <br><br>
+
+<select id="m1">
+<option value="">Seleccione</option>
+<option value="1">Suma diagonal principal</option>
+<option value="2">Mismo número de filas y columnas</option>
+<option value="3">Vector vertical</option>
+</select>
+
+<select id="m2">
+<option value="">Seleccione</option>
+<option value="1">Suma diagonal principal</option>
+<option value="2">Mismo número de filas y columnas</option>
+<option value="3">Vector vertical</option>
+</select>
+
+<select id="m3">
+<option value="">Seleccione</option>
+<option value="1">Suma diagonal principal</option>
+<option value="2">Mismo número de filas y columnas</option>
+<option value="3">Vector vertical</option>
+</select>
+</div>
+
+<div class="question">
+<p><b>9.</b> Empareja la operación:</p>
+
+A. A + B <br>
+B. kA <br>
+C. AB <br><br>
+
+<select id="m4">
+<option value="">Seleccione</option>
+<option value="1">Producto matricial</option>
+<option value="2">Producto escalar</option>
+<option value="3">Suma matricial</option>
+</select>
+
+<select id="m5">
+<option value="">Seleccione</option>
+<option value="1">Producto matricial</option>
+<option value="2">Producto escalar</option>
+<option value="3">Suma matricial</option>
+</select>
+
+<select id="m6">
+<option value="">Seleccione</option>
+<option value="1">Producto matricial</option>
+<option value="2">Producto escalar</option>
+<option value="3">Suma matricial</option>
+</select>
+</div>
+
+<div class="question">
+<p><b>10.</b> Empareja el término:</p>
+
+A. Producto punto <br>
+B. Diagonal principal <br>
+C. Igualdad de matrices <br><br>
+
+<select id="m7">
+<option value="">Seleccione</option>
+<option value="1">Elementos aii</option>
+<option value="2">Matrices mismo tamaño y elementos iguales</option>
+<option value="3">Vector fila × vector columna</option>
+</select>
+
+<select id="m8">
+<option value="">Seleccione</option>
+<option value="1">Elementos aii</option>
+<option value="2">Matrices mismo tamaño y elementos iguales</option>
+<option value="3">Vector fila × vector columna</option>
+</select>
+
+<select id="m9">
+<option value="">Seleccione</option>
+<option value="1">Elementos aii</option>
+<option value="2">Matrices mismo tamaño y elementos iguales</option>
+<option value="3">Vector fila × vector columna</option>
+</select>
+</div>
+
+<button type="button" onclick="calificar()">Enviar respuestas</button>
+
+<div id="resultado" class="resultado"></div>
+
+</form>
+
+</div>
+
+<script>
+
+function calificar(){
+
+let puntos = 0;
+
+const respuestas = {
+q1:"V",
+q2:"F",
+q3:"V",
+q4:"b",
+q5:"b",
+q6:"b",
+q7:"c"
+};
+
+for(let key in respuestas){
+let seleccion = document.querySelector(`input[name="${key}"]:checked`);
+if(seleccion && seleccion.value === respuestas[key]){
+puntos++;
+}
+}
+
+if(document.getElementById("m1").value=="2") puntos++;
+if(document.getElementById("m2").value=="1") puntos++;
+if(document.getElementById("m3").value=="3") puntos++;
+
+if(document.getElementById("m4").value=="3") puntos++;
+if(document.getElementById("m5").value=="2") puntos++;
+if(document.getElementById("m6").value=="1") puntos++;
+
+if(document.getElementById("m7").value=="3") puntos++;
+if(document.getElementById("m8").value=="1") puntos++;
+if(document.getElementById("m9").value=="2") puntos++;
+
+document.getElementById("resultado").innerHTML =
+"Calificación obtenida: <b>" + puntos + "/16</b>";
+}
+
+</script>
+
+</body>
+</html>
